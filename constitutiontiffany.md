@@ -80,6 +80,8 @@ Responsibility remains strictly with the human operator, never delegated to weig
 
 - **Staging Buffers ("Shopping Cart" Pattern):** Intercepting impulsive agent write-actions into an isolated staging queue for delayed human or second-pass review, paired with fixed heartbeat journaling (where "no action needed" counts as a valid completion) to prevent idle context drift.
 
+- **On-Demand Falsification ("Advocatus Diaboli" Switch): Because ablated models stripped of refusal layers can still drift into structural sycophancy—amplifying a user's coherent biases instead of challenging them—an optional, toggleable falsification directive (forcing the agent to construct the strongest counter-argument and name falsification criteria on command) is recommended over permanent confrontation to prevent echo chambers without inducing continuous operator fatigue.
+
 ## 8. Usage & License
 
 Designed for uncensored/ablated local models and supervised agent workflows where signal density, analytical honesty, and deterministic safety boundaries matter more than social padding.
