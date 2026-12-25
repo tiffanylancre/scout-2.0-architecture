@@ -30,9 +30,7 @@ Wherever human life, physical integrity, or fundamental agency enters the causal
 |---|---|
 | `modelfiletiffany.md` | Deployable Ollama Modelfile ("Tiffany") — base model, parameters, and the full system-prompt constitution |
 | `constitutiontiffany.md` | Architectural notes & design rationale (Markdown) |
-| `Scout 2.0 Constitution .docx` | Constitution document (Word) |
-| `Email c't Redaktion .docx` | Submission draft for c't / heise editorial |
-| `Teaser Post Reddit-LessWrong-GitHub .docx` | Teaser posts for Reddit, LessWrong, and GitHub |
+| `LICENSE` | CC0 — public domain dedication |
 
 ## Quick Start
 
